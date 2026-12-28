@@ -1,0 +1,16 @@
+# Generated Ada / C artefacts
+*.o
+*.ali
+*.nm
+*.map
+b~*
+obj/*
+!obj/.gitkeep
+**/obj/*
+!**/obj/.gitkeep
+**/FSS-v2/main
+**/FSS-rpi/main
+# Local files
+.vscode/
+Thumbs.db
+.DS_Store

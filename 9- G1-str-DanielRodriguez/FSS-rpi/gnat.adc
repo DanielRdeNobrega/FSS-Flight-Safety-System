@@ -1,0 +1,3 @@
+pragma Ravenscar;
+pragma Task_Dispatching_Policy (FIFO_Within_Priorities);
+pragma Locking_Policy (Ceiling_Locking);

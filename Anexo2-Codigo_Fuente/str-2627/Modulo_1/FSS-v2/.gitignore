@@ -1,0 +1,9 @@
+# Binarios y objetos de GNAT
+main
+*.o
+*.ali
+
+# Ficheros temporales
+*~
+#*#
+.DS_Store

@@ -1,0 +1,1078 @@
+[ 0.0023] >>> Tarea_Velocidad
+[ 0.0464] --- Tarea_Velocidad
+[ 0.0617] >>> Tarea_Altitud
+[ 0.1178] --- Tarea_Altitud
+[ 0.1325] >>> Tarea_Display
+[ 0.2004] >>> Tarea_Altitud
+[ 0.2564] --- Tarea_Altitud
+[ 0.3010] >>> Tarea_Velocidad
+[ 0.3451] --- Tarea_Velocidadch:  0
+[ 0.4004] >>> Tarea_Altitud
+[ 0.4564] --- Tarea_Altitud
+[ 0.4943] --- Tarea_Display
+[ 0.5086] >>> Tarea_Collision
+[ 0.5249] --- Tarea_Collision
+[ 0.5402] >>> Tarea_Collision
+[ 0.5564] --- Tarea_Collision
+[ 0.5718] >>> Tarea_Collision
+[ 0.5880] --- Tarea_Collision
+[ 0.6033] >>> Tarea_Altitud
+[ 0.6594] --- Tarea_Altitud
+[ 0.6737] >>> Tarea_Velocidad
+[ 0.7178] --- Tarea_Velocidad
+[ 0.7331] >>> Programa Principal
+[
+[ 0.7510] >>> Tarea_Collision
+[ 0.7672] --- Tarea_Collision 0.7500] --- Programa Principal
+[ 0.8003] >>> Tarea_Altitud
+[ 0.8564] --- Tarea_Altitud
+[ 0.9003] >>> Tarea_Velocidad
+[ 0.9443] --- Tarea_Velocidad
+[ 1.0004] >>> Tarea_Collision
+[ 1.0166] --- Tarea_Collision
+[ 1.0319] >>> Tarea_Altitud
+[ 1.0935] --- Tarea_Altitud
+[ 1.1078] >>> Tarea_Display
+[ 1.1
+[ 1.2010] >>> Tarea_Altitud
+[ 1.2508] >>> Tarea_Collision
+[ 1.2670] --- Tarea_Collision
+[ 1.2936] --- Tarea_Altitud
+[ 1.3079] >>> Tarea_Velocidad
+[ 1.396
+[ 1.4006] >>> Tarea_Altitud
+[ 1.5010] >>> Tarea_Collision
+[ 1.5172] --- Tarea_Collision
+[ 1.5325] >>> Tarea_Velocidad
+[ 1.5766] --- Tarea_VelocidadG: Modo automatic
+[ 1.6006] >>> Tarea_Altitud
+[ 1.6623] --- Tarea_Altitudo
+[ 1.6810] --- Tarea_Display
+[ 1.7503] >>> Tarea_Collision
+[ 1.7665] --- Tarea_Collision
+[ 1.8003] >>> Tarea_Altitud
+[ 1.8618] --- Tarea_Altitud
+[ 1.8762] >>> Tarea_Velocidad
+[ 1.9202] --- Tarea_Velocidad
+[ 2.0004] >>> Tarea_Collision
+[ 2.0166] --- Tarea_Collision
+[ 2.0319] >>> Tarea_Altitud
+[ 2.0935] --- Tarea_Altitud
+[ 2.1078] >>> Tarea_Velocidad
+[ 2.1519] --- Tarea_Velocidad
+[ 2.1672] >>> Tarea_Display
+[ 2.2004] >>> Tarea_Altitud
+[ 2.2621] >>> Tarea_Collision
+[ 2.2783] --- Tarea_Collision
+[ 2.2936] --- Tarea_Altitud
+[ 2.396
+[ 2.4009] >>> Tarea_Altitud
+[ 2.4625] --- Tarea_Altitud
+[ 2.4768] >>> Tarea_Velocidad
+[ 2.5051] >>> Tarea_Collision
+[ 2.5214] --- Tarea_Collision
+[ 2.6007] >>> Tarea_Altitud
+[ 2.6623] --- Tarea_Altitudco
+[ 2.6815] --- Tarea_Display
+[ 2.7003] >>> Tarea_Velocidad
+[ 2.7444] --
+[ 2.7510] >>> Tarea_Collision
+[ 2.7672] --- Tarea_Collision- Tarea_Velocidad
+[ 2.8003] >>> Tarea_Altitud
+[ 2.8618] --- Tarea_Altitud
+[ 3.0003] >>> Tarea_Collision
+[ 3.0165] --- Tarea_Collision
+[ 3.0318] >>> Tarea_Altitud
+[ 3.0934] --- Tarea_Altitud
+[ 3.1077] >>> Tarea_Velocidad
+[ 3.1518] --- Tarea_Velocidad
+[ 3.1671] >>> Tarea_Display
+[ 3.2004] >>> Tarea_Altitud
+[ 3.2621] >>> Tarea_Collision
+[ 3.2783] --- Tarea_Collision
+[ 3.2936] --- Tarea_Altitud
+[ 3.3080] >>> Tarea_Velocidad
+[ 3.3520] --- Tarea_Velocidad
+[ 3.4009] >>> Tarea_Altitud
+[ 3.4625] --- Tarea_Altitud
+[ 3.5004] >>> Tarea_Collision
+[ 3.5166] --- Tarea_Collision
+[ 3.6008] >>> Tarea_Altitud
+[ 3.6624] --- Tarea_Altitud
+[ 3.6767] >>> Tarea_Velocidad
+[ 3.7208] --- Tarea_Velocidadivo (> 35 grados)
+[ 3
+[ 3.7508] >>> Tarea_Collision
+[ 3.8004] >>> Tarea_Altitud
+[ 3.8619] --- Tarea_Altitud
+[ 3.8779] --- Tarea_Display
+[ 3.9003] >>> Tarea_Velocidad
+[ 3.9443] --- Tarea_Velocidad
+[ 4.0004] >>> Tarea_Collision
+[ 4.0166] --- Tarea_Collision
+[ 4.0319] >>> Tarea_Altitud
+[ 4.0935] --- Tarea_Altitud
+[ 4.1078] >>> Tarea_Display
+[ 4.
+[ 4.2010] >>> Tarea_Altitud
+[ 4.2508] >>> Tarea_Collision
+[ 4.2670] --- Tarea_Collision
+[ 4.2937] --- Tarea_Altitud
+[ 4.3080] >>> Tarea_Velocidad
+[ 4.3
+[ 4.4006] >>> Tarea_Altitud
+[ 4.5009] >>> Tarea_Collision
+[ 4.5171] --- Tarea_Collision
+[ 4.5325] >>> Tarea_Velocidad
+[ 4.5765] --- Tarea_VelocidadSSG: Alabeo exces
+[ 4.6006] >>> Tarea_Altitud
+[ 4.6622] --- Tarea_Altitudivo (> 35 grados)
+[ 4.7114] --- Tarea_Display
+[ 4.7503] >>> Tarea_Collision
+[ 4.7665] --- Tarea_Collision
+[ 4.8003] >>> Tarea_Altitud
+[ 4.8619] --- Tarea_Altitud
+[ 4.8762] >>> Tarea_Velocidad
+[ 4.9202] --- Tarea_Velocidad
+[ 5.0004] >>> Tarea_Collision
+[ 5.0166] --- Tarea_Collision
+[ 5.0319] >>> Tarea_Altitud
+[ 5.0935] --- Tarea_Altitud
+[ 5.1078] >>> Tarea_Velocidad
+[ 5.1519] --- Tarea_Velocidad
+[ 5.1672] >>> Tarea_Display
+[ 5.2004] >>> Tarea_Altitud
+[ 5.2621] >>> Tarea_Collision
+[ 5.2783] --- Tarea_Collision
+[ 5.2936] --- Tarea_Altitud
+[ 5.3
+[ 5.4009] >>> Tarea_Altitud
+[ 5.4625] --- Tarea_Altitud
+[ 5.4768] >>> Tarea_Velocidad
+[ 5.5051] >>> Tarea_Collision
+[ 5.5214] --- Tarea_Collision
+[ 5.6006] >>> Tarea_Altitud
+[ 5.6622] --- Tarea_Altitudsivo (> 35 grados)
+[ 5.7009] >>> Tarea_Velocidad
+[ 5.7450] 
+[ 5.7506] >>> Tarea_Collision
+[ 5.7669] --- Tarea_Collision--- Tarea_Velocidadodo automatico
+[ 5.8003] >>> Tarea_Altitud
+[ 5.8619] --- Tarea_Altitud
+[ 5.8782] --- Tarea_Display
+[ 6.0003] >>> Tarea_Collision
+[ 6.0165] --- Tarea_Collision
+[ 6.0318] >>> Tarea_Altitud
+[ 6.0934] --- Tarea_Altitud
+[ 6.1077] >>> Tarea_Velocidad
+[ 6.1518] --- Tarea_Velocidad
+[ 6.1671] >>> Tarea_Display
+[ 6.2004] >>> Tarea_Altitud
+[ 6.2621] >>> Tarea_Collision
+[ 6.2783] --- Tarea_Collision
+[ 6.2936] --- Tarea_Altitud
+[ 6.3079] >>> Tarea_Velocidad
+[ 6.3520] --- Tarea_Velocidad
+[ 6.4009] >>> Tarea_Altitud
+[ 6.4625] --- Tarea_Altitud
+[
+[ 6.5008] >>> Tarea_Collision
+[ 6.6009] >>> Tarea_Altitud
+[ 6.6625] --- Tarea_Altitud
+[ 6.6768] >>> Tarea_Velocidad
+[ 6.7209] --- Tarea_Velocidado
+[ 6.7406] --- Tarea
+[ 6.7508] >>> Tarea_Collision
+[ 6.7670] --- Tarea_Collision_Display
+[ 6.8003] >>> Tarea_Altitud
+[ 6.8619] --- Tarea_Altitud
+[ 6.9003] >>> Tarea_Velocidad
+[ 6.9443] --- Tarea_Velocidad
+[ 7.0004] >>> Tarea_Collision
+[ 7.0166] --- Tarea_Collision
+[ 7.0319] >>> Tarea_Altitud
+[ 7.0879] --- Tarea_Altitud
+[ 7.1023] >>> Tarea_Display
+[ 7.2006] >>> Tarea_Altitud
+[ 7.2567] >>> Tarea_Collision
+[ 7.2729] --- Tarea_Collision
+[ 7.2882] --- Tarea_Altitud
+[ 7.3026] >>> Tarea_Velocidad
+[ 7.3466] --- Tarea_Velocidaditch:  0
+[ 7.4009] >>> Tarea_Altitud
+[ 7.4570] --- Tarea_Altitud0
+[ 7.5007] >>> Tarea_Collision
+[ 7.5170] --- Tarea_Collision
+[ 7.5323] >>> Tarea_Velocidad
+[ 7.5764] --- Tarea_Velocidad)
+[ 7.5962
+[ 7.6008] >>> Tarea_Altitud
+[ 7.6888] --- Tarea_Display
+[ 7.7503] >>> Tarea_Collision
+[ 7.7665] --- Tarea_Collision
+[ 7.8003] >>> Tarea_Altitud
+[ 7.8563] --- Tarea_Altitud
+[ 7.8706] >>> Tarea_Velocidad
+[ 7.9147] --- Tarea_Velocidad
+[ 8.0004] >>> Tarea_Collision
+[ 8.0166] --- Tarea_Collision
+[ 8.0319] >>> Tarea_Altitud
+[ 8.0879] --- Tarea_Altitud
+[ 8.1023] >>> Tarea_Velocidad
+[ 8.1463] --- Tarea_Velocidad
+[ 8.1617] >>> Tarea_Display
+[ 8.1952] 
+[ 8.2008] >>> Tarea_Altitud
+[ 8.2570] >>> Tarea_Collision
+[ 8.2732] --- Tarea_Collision
+[ 8.4010] >>> Tarea_Altitud
+[ 8.4570] --- Tarea_Altitud
+[ 8.4713] >>> Tarea_Velocidad
+[
+[ 8.5003] >>> Tarea_Collision
+[ 8.5470] --- Tarea_Velocidad0
+[ 8.5962
+[ 8.6008] >>> Tarea_Altitud
+[ 8.6889] --- Tarea_Di
+[ 8.7006] >>> Tarea_Velocidad
+[ 8.7447] -
+[ 8.7508] >>> Tarea_Collision
+[ 8.7670] --- Tarea_Collision-- Tarea_Velocidadsplay
+[ 8.8003] >>> Tarea_Altitud
+[ 8.8563] --- Tarea_Altitud
+[ 9.0003] >>> Tarea_Collision
+[ 9.0165] --- Tarea_Collision
+[ 9.0318] >>> Tarea_Altitud
+[ 9.0934] --- Tarea_Altitud
+[ 9.1077] >>> Tarea_Velocidad
+[ 9.1518] --- Tarea_Velocidad
+[ 9.1671] >>> Tarea_Display
+[ 9.2004] >>> Tarea_Altitud
+[ 9.2621] >>> Tarea_Collision
+[ 9.2783] --- Tarea_Collision
+[ 9.2936] --- Tarea_Altitud
+[ 9.3080] >>> Tarea_Velocidad
+[ 9.3520] --- Tarea_Velocidad
+[ 9.4009] >>> Tarea_Altitud
+[ 9.4625] --- Tarea_Altitud
+[ 9.5004] >>> Tarea_Collision
+[ 9.5166] --- Tarea_Collision
+[ 9.6009] >>> Tarea_Altitud
+[ 9.6625] --- Tarea_Altitud
+[ 9.6768] >>> Tarea_Velocidad
+[ 9.7209] --- Tarea_Velocidadico
+[ 9.7416] --- Tar
+[ 9.7508] >>> Tarea_Collision
+[ 9.7670] --- Tarea_Collisionea_Display
+[ 9.8003] >>> Tarea_Altitud
+[ 9.8619] --- Tarea_Altitud
+[ 9.9003] >>> Tarea_Velocidad
+[ 9.9443] --- Tarea_Velocidad
+[ 10.000] >>> Tarea_Collision
+[ 10.016] --- Tarea_Collision
+[ 10.031] >>> Tarea_Altitud
+[ 10.087] --- Tarea_Altitud
+[ 10.102] >>> Tarea_Display
+[ 10.200] >>> Tarea_Altitud
+[ 10.256] >>> Tarea_Collision
+[ 10.272] --- Tarea_Collision
+[ 10.288] --- Tarea_Altitud
+[ 10.302] >>> Tarea_Velocidad
+[ 10.348] --- Tarea_Velocidadtch:  0
+[ 10.400] >>> Tarea_Altitud
+[ 10.457] --- Tarea_Altitud00
+[ 1
+[ 10.500] >>> Tarea_Collision
+[ 10.516] --- Tarea_Collision
+[ 10.532] >>> Tarea_Velocidad
+[ 10.577] --- Tarea_Velocidad0.498] --- Tare
+[ 10.600] >>> Tarea_Altitud
+[ 10.656] --- Tarea_Altituda_Display
+[ 10.750] >>> Tarea_Collision
+[ 10.766] --- Tarea_Collision
+[ 10.800] >>> Tarea_Altitud
+[ 10.856] --- Tarea_Altitud
+[ 10.870] >>> Tarea_Velocidad
+[ 10.916] --- Tarea_Velocidad
+[ 11.000] >>> Tarea_Collision
+[ 11.016] --- Tarea_Collision
+[ 11.031] >>> Tarea_Altitud
+[ 11.087] --- Tarea_Altitud
+[ 11.102] >>> Tarea_Velocidad
+[ 11.147] --- Tarea_Velocidad
+[ 11.163] >>> Tarea_Display
+[ 11.19
+[ 11.200] >>> Tarea_Altitud
+[ 11.257] >>> Tarea_Collision
+[ 11.273] --- Tarea_Collision
+[ 11.400] >>> Tarea_Altitud
+[ 11.457] --- Tarea_Altitud
+[ 11.471] >>> Tarea_Velocidad
+[
+[ 11.500] >>> Tarea_Collision
+[ 11.548] --- Tarea_Velocidad00
+[ 11.591] --- Tare
+[ 11.600] >>> Tarea_Altitud
+[ 11.656] --- Tarea_Altituda_Display
+[ 11.700] >>> Tarea_Velocidad
+[ 11.745]
+[ 11.751] >>> Tarea_Collision
+[ 11.767] --- Tarea_Collision --- Tarea_Velocidad
+[ 11.800] >>> Tarea_Altitud
+[ 11.856] --- Tarea_Altitud
+[ 12.000] >>> Tarea_Collision
+[ 12.016] --- Tarea_Collision
+[ 12.031] >>> Tarea_Altitud
+[ 12.087] --- Tarea_Altitud
+[ 12.102] >>> Tarea_Velocidad
+[ 12.146] --- Tarea_Velocidad
+[ 12.161] >>> Tarea_Display
+[ 12.195] 
+[ 12.200] >>> Tarea_Altitud
+[ 12.256] >>> Tarea_Collision
+[ 12.273] --- Tarea_Collision
+[ 12.288] --- Tarea_Altitud
+[ 12.302] >>> Tarea_Velocidad
+[ 12.394] ..
+[ 12.400] >>> Tarea_Altitud
+[
+[ 12.500] >>> Tarea_Collision
+[ 12.588] --- Tarea_Disp
+[ 12.600] >>> Tarea_Altitud
+[ 12.656] --- Tarea_Altitud
+[ 12.671] >>> Tarea_Velocidad
+[ 12.715] --- Tarea_Velocidadlay
+[ 12.750] >>> Tarea_Collision
+[ 12.766] --- Tarea_Collision
+[ 12.800] >>> Tarea_Altitud
+[ 12.856] --- Tarea_Altitud
+[ 12.900] >>> Tarea_Velocidad
+[ 12.944] --- Tarea_Velocidad
+[ 13.000] >>> Tarea_Collision
+[ 13.016] --- Tarea_Collision
+[ 13.031] >>> Tarea_Altitud
+[ 13.088] --- Tarea_Altitud
+[ 13.102] >>> Tarea_Display
+[ 13.200] >>> Tarea_Altitud
+[ 13.256] >>> Tarea_Collision
+[ 13.272] --- Tarea_Collision
+[ 13.288] --- Tarea_Altitud
+[ 13.302] >>> Tarea_Velocidad
+[ 13.346] --- Tarea_Velocidadtch:  0
+[ 13.400] >>> Tarea_Altitud
+[ 13.456] --- Tarea_Altitud
+[ 13.496
+[ 13.501] >>> Tarea_Collision
+[ 13.517] --- Tarea_Collision
+[ 13.532] >>> Tarea_Velocidad
+[ 13.576] --- Tarea_Velocidad] --- Tarea_Displ
+[ 13.600] >>> Tarea_Altitud
+[ 13.656] --- Tarea_Altituday
+[ 13.750] >>> Tarea_Collision
+[ 13.766] --- Tarea_Collision
+[ 13.800] >>> Tarea_Altitud
+[ 13.856] --- Tarea_Altitud
+[ 13.870] >>> Tarea_Velocidad
+[ 13.914] --- Tarea_Velocidad
+[ 14.000] >>> Tarea_Collision
+[ 14.016] --- Tarea_Collision
+[ 14.031] >>> Tarea_Altitud
+[ 14.088] --- Tarea_Altitud
+[ 14.102] >>> Tarea_Velocidad
+[ 14.146] --- Tarea_Velocidad
+[ 14.161] >>> Tarea_Display
+[ 14.195] 
+[ 14.200] >>> Tarea_Altitud
+[ 14.257] >>> Tarea_Collision
+[ 14.273] --- Tarea_Collision
+[ 14.400] >>> Tarea_Altitud
+[ 14.456] --- Tarea_Altitud
+[ 14.470] >>> Tarea_Velocidad
+[ 1
+[ 14.500] >>> Tarea_Collision
+[ 14.546] --- Tarea_Velocidad
+[ 14.587] --- Tarea_Displ
+[ 14.600] >>> Tarea_Altitud
+[ 14.656] --- Tarea_Altituday
+[ 14.700] >>> Tarea_Velocidad
+[ 14.744] --
+[ 14.751] >>> Tarea_Collision
+[ 14.767] --- Tarea_Collision- Tarea_Velocidad
+[ 14.800] >>> Tarea_Altitud
+[ 14.856] --- Tarea_Altitud
+[ 15.000] >>> Tarea_Collision
+[ 15.016] --- Tarea_Collision
+[ 15.031] >>> Tarea_Altitud
+[ 15.087] --- Tarea_Altitud
+[ 15.102] >>> Tarea_Velocidad
+[ 15.146] --- Tarea_Velocidad
+[ 15.161] >>> Tarea_Display
+[ 15.195] 
+[ 15.200] >>> Tarea_Altitud
+[ 15.256] >>> Tarea_Collision
+[ 15.273] --- Tarea_Collision
+[ 15.288] --- Tarea_Altitud
+[ 15.302] >>> Tarea_Velocidad
+[ 15.394] ..
+[ 15.400] >>> Tarea_Altitud
+[
+[ 15.500] >>> Tarea_Collision
+[ 15.588] --- Tarea_Disp
+[ 15.600] >>> Tarea_Altitud
+[ 15.656] --- Tarea_Altitud
+[ 15.671] >>> Tarea_Velocidad
+[ 15.715] --- Tarea_Velocidadlay
+[ 15.750] >>> Tarea_Collision
+[ 15.766] --- Tarea_Collision
+[ 15.800] >>> Tarea_Altitud
+[ 15.856] --- Tarea_Altitud
+[ 15.900] >>> Tarea_Velocidad
+[ 15.944] --- Tarea_Velocidad
+[ 16.000] >>> Tarea_Collision
+[ 16.016] --- Tarea_Collision
+[ 16.031] >>> Tarea_Altitud
+[ 16.088] --- Tarea_Altitud
+[ 16.102] >>> Tarea_Display
+[ 16.200] >>> Tarea_Altitud
+[ 16.256] >>> Tarea_Collision
+[ 16.272] --- Tarea_Collision
+[ 16.288] --- Tarea_Altitud
+[ 16.302] >>> Tarea_Velocidad
+[ 16.346] --- Tarea_Velocidadtch:  0
+[ 16.400] >>> Tarea_Altitud
+[ 16.456] --- Tarea_Altitud
+[ 16.496
+[ 16.501] >>> Tarea_Collision
+[ 16.517] --- Tarea_Collision
+[ 16.532] >>> Tarea_Velocidad
+[ 16.576] --- Tarea_Velocidad] --- Tarea_Displ
+[ 16.600] >>> Tarea_Altitud
+[ 16.656] --- Tarea_Altituday
+[ 16.750] >>> Tarea_Collision
+[ 16.766] --- Tarea_Collision
+[ 16.800] >>> Tarea_Altitud
+[ 16.856] --- Tarea_Altitud
+[ 16.870] >>> Tarea_Velocidad
+[ 16.914] --- Tarea_Velocidad
+[ 17.000] >>> Tarea_Collision
+[ 17.016] --- Tarea_Collision
+[ 17.031] >>> Tarea_Altitud
+[ 17.087] --- Tarea_Altitud
+[ 17.102] >>> Tarea_Velocidad
+[ 17.146] --- Tarea_Velocidad
+[ 17.161] >>> Tarea_Display
+[ 17.195] 
+[ 17.200] >>> Tarea_Altitud
+[ 17.257] >>> Tarea_Collision
+[ 17.273] --- Tarea_Collision
+[ 17.400] >>> Tarea_Altitud
+[ 17.456] --- Tarea_Altitud
+[ 17.470] >>> Tarea_Velocidad
+[ 1
+[ 17.500] >>> Tarea_Collision
+[ 17.546] --- Tarea_Velocidad
+[ 17.587] --- Tarea_Displ
+[ 17.600] >>> Tarea_Altitud
+[ 17.656] --- Tarea_Altituday
+[ 17.700] >>> Tarea_Velocidad
+[ 17.744] --
+[ 17.751] >>> Tarea_Collision
+[ 17.767] --- Tarea_Collision- Tarea_Velocidad
+[ 17.800] >>> Tarea_Altitud
+[ 17.856] --- Tarea_Altitud
+[ 18.000] >>> Tarea_Collision
+[ 18.016] --- Tarea_Collision
+[ 18.031] >>> Tarea_Altitud
+[ 18.087] --- Tarea_Altitud
+[ 18.102] >>> Tarea_Velocidad
+[ 18.146] --- Tarea_Velocidad
+[ 18.161] >>> Tarea_Display
+[ 18.195] 
+[ 18.200] >>> Tarea_Altitud
+[ 18.256] >>> Tarea_Collision
+[ 18.273] --- Tarea_Collision
+[ 18.288] --- Tarea_Altitud
+[ 18.302] >>> Tarea_Velocidad
+[ 18.394] ..
+[ 18.400] >>> Tarea_Altitud
+[
+[ 18.500] >>> Tarea_Collision
+[ 18.588] --- Tarea_Disp
+[ 18.600] >>> Tarea_Altitud
+[ 18.656] --- Tarea_Altitud
+[ 18.671] >>> Tarea_Velocidad
+[ 18.715] --- Tarea_Velocidadlay
+[ 18.750] >>> Tarea_Collision
+[ 18.766] --- Tarea_Collision
+[ 18.800] >>> Tarea_Altitud
+[ 18.856] --- Tarea_Altitud
+[ 18.900] >>> Tarea_Velocidad
+[ 18.944] --- Tarea_Velocidad
+[ 19.000] >>> Tarea_Collision
+[ 19.016] --- Tarea_Collision
+[ 19.031] >>> Tarea_Altitud
+[ 19.087] --- Tarea_Altitud
+[ 19.102] >>> Tarea_Display
+[ 19.200] >>> Tarea_Altitud
+[ 19.256] >>> Tarea_Collision
+[ 19.272] --- Tarea_Collision
+[ 19.288] --- Tarea_Altitud
+[ 19.302] >>> Tarea_Velocidad
+[ 19.346] --- Tarea_Velocidadtch:  0
+[ 19.400] >>> Tarea_Altitud
+[ 19.456] --- Tarea_Altitud
+[ 19.496
+[ 19.501] >>> Tarea_Collision
+[ 19.517] --- Tarea_Collision
+[ 19.532] >>> Tarea_Velocidad
+[ 19.576] --- Tarea_Velocidad] --- Tarea_Displ
+[ 19.600] >>> Tarea_Altitud
+[ 19.656] --- Tarea_Altituday
+[ 19.750] >>> Tarea_Collision
+[ 19.766] --- Tarea_Collision
+[ 19.800] >>> Tarea_Altitud
+[ 19.856] --- Tarea_Altitud
+[ 19.870] >>> Tarea_Velocidad
+[ 19.914] --- Tarea_Velocidad
+[ 20.000] >>> Tarea_Collision
+[ 20.016] --- Tarea_Collision
+[ 20.032] >>> Tarea_Altitud
+[ 20.088] --- Tarea_Altitud
+[ 20.102] >>> Tarea_Velocidad
+[ 20.146] --- Tarea_Velocidad
+[ 20.161] >>> Tarea_Modo
+[ 20.174] --- Tarea_Modo
+[ 20.187] >>> Tarea_Displ
+[ 20.200] >>> Tarea_Altitud
+[ 20.244] -
+[ 20.251] >>> Tarea_Collision
+[ 20.267] --- Tarea_Collision-- Tarea_Altituday
+[ 2
+[ 20.400] >>> Tarea_Altitud
+[ 20.445] --- Tarea_Altitud
+[ 20.459] >>> Tarea_Velocidad
+[ 20.501] >>> Tarea_Collision
+[ 20.517] --- Tarea_Collision
+[ 20.585] --- Tarea_Display
+[ 20.600] >>> Tarea_Altitud
+[ 20.644] --- Tarea_Altitud
+[ 20.700] >>> Tarea_Velocidad
+[ 20.742] --- Ta
+[ 20.750] >>> Tarea_Collision
+[ 20.767] --- Tarea_Collisionrea_Velocidad
+[ 20.800] >>> Tarea_Altitud
+[ 20.844] --- Tarea_Altitud
+[ 21.000] >>> Tarea_Collision
+[ 21.016] --- Tarea_Collision
+[ 21.031] >>> Tarea_Altitud
+[ 21.075] --- Tarea_Altitud
+[ 21.090] >>> Tarea_Velocidad
+[ 21.132] --- Tarea_Velocidad
+[ 21.147] >>> Tarea_Display
+[ 21.200] >>> Tarea_Altitud
+[ 21.244] -
+[ 21.250] >>> Tarea_Collision
+[ 21.266] --- Tarea_Collision-- Tarea_Altitud
+[ 21.300] >>> Tarea_Velocidad
+[ 21.342] --- Tarea_Velocidad:  600
+
+[ 21.400] >>> Tarea_Altitud
+[ 21.501] >>> Tarea_Collision
+[ 21.517] --- Tarea_CollisionMSSG: Modo manual
+[ 21.545] --- Tarea_Display
+[ 21.600] >>> Tarea_Altitud
+[ 21.644] --- Tarea_Altitud
+[ 21.658] >>> Tarea_Velocidad
+[ 21.700] --- Tarea_Velocidad
+[ 21.750] >>> Tarea_Collision
+[ 21.766] --- Tarea_Collision
+[ 21.800] >>> Tarea_Altitud
+[ 21.844] --- Tarea_Altitud
+[ 21.900] >>> Tarea_Velocidad
+[ 21.942] --- Tarea_Velocidad
+[ 22.000] >>> Tarea_Collision
+[ 22.016] --- Tarea_Collision
+[ 22.031] >>> Tarea_Altitud
+[ 22.076] --- Tarea_Altitud
+[ 22.090] >>> Tarea_Display
+[ 22.19
+[ 22.200] >>> Tarea_Altitud
+[ 22.244] -
+[ 22.250] >>> Tarea_Collision
+[ 22.267] --- Tarea_Collision-- Tarea_Altitud
+[ 22.290] >>> Tarea_Velocidad
+[ 2
+[ 22.400] >>> Tarea_Altitud
+[ 22.444] --- Tarea_Altitud2.398] --- Tarea_Display
+[ 22.500] >>> Tarea_Collision
+[ 22.516] --- Tarea_Collision
+[ 22.531] >>> Tarea_Velocidad
+[ 22.573] --- Tarea_Velocidad
+[ 22.600] >>> Tarea_Altitud
+[ 22.644] --- Tarea_Altitud
+[ 22.750] >>> Tarea_Collision
+[ 22.766] --- Tarea_Collision
+[ 22.800] >>> Tarea_Altitud
+[ 22.844] --- Tarea_Altitud
+[ 22.858] >>> Tarea_Velocidad
+[ 22.900] --- Tarea_Velocidad
+[ 23.000] >>> Tarea_Collision
+[ 23.016] --- Tarea_Collision
+[ 23.031] >>> Tarea_Altitud
+[ 23.076] --- Tarea_Altitud
+[ 23.090] >>> Tarea
+[ 23.100] >>> Tarea_Velocidad
+[ 23.142] --- Tarea_Velocidad_Display
+[ 23.200] >>> Tarea_Altitud
+[ 23.244] -
+[ 23.250] >>> Tarea_Collision
+[ 23.266] --- Tarea_Collision-- Tarea_Altitud
+[ 2
+[ 23.400] >>> Tarea_Altitud
+[ 23.444] --- Tarea_Altitud
+[ 23.459] >>> Tarea_Velocidad
+[ 23.501] >>> Tarea_Collision
+[ 23.517] --- Tarea_Collision
+[ 23.532] --- Tarea_Velocidad3.398] --- Tarea_Display
+[ 23.600] >>> Tarea_Altitud
+[ 23.644] --- Tarea_Altitud
+[ 23.700] >>> Tarea_Velocidad
+[ 23.742] --- Ta
+[ 23.750] >>> Tarea_Collision
+[ 23.767] --- Tarea_Collisionrea_Velocidad
+[ 23.800] >>> Tarea_Altitud
+[ 23.844] --- Tarea_Altitud
+[ 24.000] >>> Tarea_Collision
+[ 24.016] --- Tarea_Collision
+[ 24.031] >>> Tarea_Altitud
+[ 24.075] --- Tarea_Altitud
+[ 24.090] >>> Tarea_Velocidad
+[ 24.132] --- Tarea_Velocidad
+[ 24.147] >>> Tarea_Display
+[ 24.200] >>> Tarea_Altitud
+[ 24.244] -
+[ 24.250] >>> Tarea_Collision
+[ 24.266] --- Tarea_Collision-- Tarea_Altitud
+[ 24.300] >>> Tarea_Velocidad
+[ 24.342] --- Tarea_Velocidad:  600
+[ 24.400] >>> Tarea_Altitud
+[ 24.444] --- Tarea_Altitud
+[ 24.500] >>> Tarea_Collision
+[ 24.517] --- Tarea_Collision MSSG: Modo manual
+[ 24.545] --- Tarea_Display
+[ 24.600] >>> Tarea_Altitud
+[ 24.644] --- Tarea_Altitud
+[ 24.658] >>> Tarea_Velocidad
+[ 24.700] --- Tarea_Velocidad
+[ 24.750] >>> Tarea_Collision
+[ 24.766] --- Tarea_Collision
+[ 24.800] >>> Tarea_Altitud
+[ 24.844] --- Tarea_Altitud
+[ 24.900] >>> Tarea_Velocidad
+[ 24.942] --- Tarea_Velocidad
+[ 25.000] >>> Tarea_Collision
+[ 25.016] --- Tarea_Collision
+[ 25.031] >>> Tarea_Altitud
+[ 25.076] --- Tarea_Altitud
+[ 25.090] >>> Tarea_Display
+[ 25.1
+[ 25.200] >>> Tarea_Altitud
+[ 25.244] -
+[ 25.250] >>> Tarea_Collision
+[ 25.267] --- Tarea_Collision-- Tarea_Altitud
+[ 25.290] >>> Tarea_Velocidad
+[
+[ 25.400] >>> Tarea_Altitud
+[ 25.444] --- Tarea_Altitud 25.399] --- Tarea_Display
+[ 25.500] >>> Tarea_Collision
+[ 25.516] --- Tarea_Collision
+[ 25.531] >>> Tarea_Velocidad
+[ 25.573] --- Tarea_Velocidad
+[ 25.600] >>> Tarea_Altitud
+[ 25.644] --- Tarea_Altitud
+[ 25.750] >>> Tarea_Collision
+[ 25.766] --- Tarea_Collision
+[ 25.800] >>> Tarea_Altitud
+[ 25.844] --- Tarea_Altitud
+[ 25.858] >>> Tarea_Velocidad
+[ 25.900] --- Tarea_Velocidad
+[ 26.000] >>> Tarea_Collision
+[ 26.016] --- Tarea_Collision
+[ 26.031] >>> Tarea_Altitud
+[ 26.076] --- Tarea_Altitud
+[ 26.090] >>> Tarea
+[ 26.100] >>> Tarea_Velocidad
+[ 26.142] --- Tarea_Velocida_Display
+[ 26.200] >>> Tarea_Altitud
+[ 26.244] -
+[ 26.250] >>> Tarea_Collision
+[ 26.266] --- Tarea_Collision-- Tarea_Altitud
+[ 26.
+[ 26.401] >>> Tarea_Altitud
+[ 26.445] --- Tarea_Altitud
+[ 26.459] >>> Tarea_Velocidad
+[ 26.501] >>> Tarea_Collision
+[ 26.517] --- Tarea_Collision
+[ 26.532] --- Tarea_Velocidad398] --- Tarea_Display
+[ 26.600] >>> Tarea_Altitud
+[ 26.644] --- Tarea_Altitud
+[ 26.700] >>> Tarea_Velocidad
+[ 26.742] --- Ta
+[ 26.750] >>> Tarea_Collision
+[ 26.767] --- Tarea_Collisionrea_Velocidad
+[ 26.800] >>> Tarea_Altitud
+[ 26.844] --- Tarea_Altitud
+[ 27.000] >>> Tarea_Collision
+[ 27.016] --- Tarea_Collision
+[ 27.031] >>> Tarea_Altitud
+[ 27.075] --- Tarea_Altitud
+[ 27.090] >>> Tarea_Velocidad
+[ 27.132] --- Tarea_Velocidad
+[ 27.147] >>> Tarea_Display
+[ 27.200] >>> Tarea_Altitud
+[ 27.244] -
+[ 27.250] >>> Tarea_Collision
+[ 27.266] --- Tarea_Collision-- Tarea_Altitud
+[ 27.300] >>> Tarea_Velocidad
+[ 27.342] --- Tarea_Velocidad:  600
+
+[ 27.400] >>> Tarea_Altitud
+[ 27.501] >>> Tarea_Collision
+[ 27.517] --- Tarea_CollisionMSSG: Modo manual
+[ 27.545] --- Tarea_Display
+[ 27.600] >>> Tarea_Altitud
+[ 27.644] --- Tarea_Altitud
+[ 27.658] >>> Tarea_Velocidad
+[ 27.700] --- Tarea_Velocidad
+[ 27.750] >>> Tarea_Collision
+[ 27.766] --- Tarea_Collision
+[ 27.800] >>> Tarea_Altitud
+[ 27.844] --- Tarea_Altitud
+[ 27.900] >>> Tarea_Velocidad
+[ 27.942] --- Tarea_Velocidad
+[ 28.000] >>> Tarea_Collision
+[ 28.016] --- Tarea_Collision
+[ 28.031] >>> Tarea_Altitud
+[ 28.076] --- Tarea_Altitud
+[ 28.090] >>> Tarea_Display
+[ 28.19
+[ 28.200] >>> Tarea_Altitud
+[ 28.244] -
+[ 28.250] >>> Tarea_Collision
+[ 28.267] --- Tarea_Collision-- Tarea_Altitud
+[ 28.290] >>> Tarea_Velocidad
+[ 2
+[ 28.400] >>> Tarea_Altitud
+[ 28.444] --- Tarea_Altitud8.398] --- Tarea_Display
+[ 28.500] >>> Tarea_Collision
+[ 28.516] --- Tarea_Collision
+[ 28.531] >>> Tarea_Velocidad
+[ 28.573] --- Tarea_Velocidad
+[ 28.600] >>> Tarea_Altitud
+[ 28.644] --- Tarea_Altitud
+[ 28.750] >>> Tarea_Collision
+[ 28.766] --- Tarea_Collision
+[ 28.800] >>> Tarea_Altitud
+[ 28.844] --- Tarea_Altitud
+[ 28.858] >>> Tarea_Velocidad
+[ 28.900] --- Tarea_Velocidad
+[ 29.000] >>> Tarea_Collision
+[ 29.016] --- Tarea_Collision
+[ 29.031] >>> Tarea_Altitud
+[ 29.076] --- Tarea_Altitud
+[ 29.090] >>> Tarea
+[ 29.100] >>> Tarea_Velocidad
+[ 29.142] --- Tarea_Velocidad_Display
+[ 29.200] >>> Tarea_Altitud
+[ 29.244] -
+[ 29.250] >>> Tarea_Collision
+[ 29.266] --- Tarea_Collision-- Tarea_Altitud
+[ 2
+[ 29.400] >>> Tarea_Altitud
+[ 29.444] --- Tarea_Altitud
+[ 29.459] >>> Tarea_Velocidad
+[ 29.501] >>> Tarea_Collision
+[ 29.517] --- Tarea_Collision
+[ 29.532] --- Tarea_Velocidad9.398] --- Tarea_Display
+[ 29.600] >>> Tarea_Altitud
+[ 29.644] --- Tarea_Altitud
+[ 29.700] >>> Tarea_Velocidad
+[ 29.742] --- Ta
+[ 29.750] >>> Tarea_Collision
+[ 29.767] --- Tarea_Collisionrea_Velocidad
+[ 29.800] >>> Tarea_Altitud
+[ 29.844] --- Tarea_Altitud
+[ 30.000] >>> Tarea_Collision
+[ 30.016] --- Tarea_Collision
+[ 30.031] >>> Tarea_Altitud
+[ 30.075] --- Tarea_Altitud
+[ 30.090] >>> Tarea_Velocidad
+[ 30.133] --- Tarea_Velocidad
+[ 30.148] >>> Tarea_Display
+[ 30.200] >>> Tarea_Altitud
+[ 30.244] -
+[ 30.250] >>> Tarea_Collision
+[ 30.266] --- Tarea_Collision-- Tarea_Altitud
+[ 30.300] >>> Tarea_Velocidad
+[ 30.343] --- Tarea_Velocidadeed:  600
+[ 30.400] >>> Tarea_Altitud
+[ 30.444] --- Tarea_Altitud
+[ 30.495] 
+[ 30.500] >>> Tarea_Collision
+[ 30.547] --- Tarea_Display
+[ 30.600] >>> Tarea_Altitud
+[ 30.644] --- Tarea_Altitud
+[ 30.658] >>> Tarea_Velocidad
+[ 30.702] --- Tarea_Velocidad
+[ 30.750] >>> Tarea_Collision
+[ 30.766] --- Tarea_Collision
+[ 30.800] >>> Tarea_Altitud
+[ 30.844] --- Tarea_Altitud
+[ 30.900] >>> Tarea_Velocidad
+[ 30.943] --- Tarea_Velocidad
+[ 31.000] >>> Tarea_Collision
+[ 31.016] --- Tarea_Collision
+[ 31.031] >>> Tarea_Altitud
+[ 31.076] --- Tarea_Altitud
+[ 31.090] >>> Tarea_Display
+[ 31.196
+[ 31.200] >>> Tarea_Altitud
+[ 31.244] -
+[ 31.250] >>> Tarea_Collision
+[ 31.267] --- Tarea_Collision-- Tarea_Altitud
+[ 31.290] >>> Tarea_Velocidad
+[
+[ 31.400] >>> Tarea_Altitud
+[ 31.444] --- Tarea_Altitud 31.399] --- Tarea_Display
+[ 31.500] >>> Tarea_Collision
+[ 31.516] --- Tarea_Collision
+[ 31.531] >>> Tarea_Velocidad
+[ 31.575] --- Tarea_Velocidad
+[ 31.600] >>> Tarea_Altitud
+[ 31.644] --- Tarea_Altitud
+[ 31.750] >>> Tarea_Collision
+[ 31.766] --- Tarea_Collision
+[ 31.800] >>> Tarea_Altitud
+[ 31.844] --- Tarea_Altitud
+[ 31.858] >>> Tarea_Velocidad
+[ 31.901] --- Tarea_Velocidad
+[ 32.000] >>> Tarea_Collision
+[ 32.016] --- Tarea_Collision
+[ 32.031] >>> Tarea_Altitud
+[ 32.076] --- Tarea_Altitud
+[ 32.090] >>> Tarea
+[ 32.100] >>> Tarea_Velocidad
+[ 32.142] --- Tarea_Velocida_Display
+[ 32.200] >>> Tarea_Altitud
+[ 32.244] -
+[ 32.250] >>> Tarea_Collision
+[ 32.266] --- Tarea_Collisio-- Tarea_Altitud
+[ 32.39
+[ 32.401] >>> Tarea_Altitud
+[ 32.445] --- Tarea_Altitud
+[ 32.459] >>> Tarea_Velocidad
+[ 32.501] >>> Tarea_Collision
+[ 32.517] --- Tarea_Collision
+[ 32.532] --- Tarea_Velocidad7] --- Tarea_Display
+[ 32.600] >>> Tarea_Altitud
+[ 32.644] --- Tarea_Altitud
+[ 32.700] >>> Tarea_Velocidad
+[ 32.742] --- Ta
+[ 32.750] >>> Tarea_Collision
+[ 32.767] --- Tarea_Collisionrea_Velocidad
+[ 32.800] >>> Tarea_Altitud
+[ 32.844] --- Tarea_Altitud
+[ 33.000] >>> Tarea_Collision
+[ 33.016] --- Tarea_Collision
+[ 33.031] >>> Tarea_Altitud
+[ 33.075] --- Tarea_Altitud
+[ 33.090] >>> Tarea_Velocidad
+[ 33.132] --- Tarea_Velocidad
+[ 33.147] >>> Tarea_Display
+[ 33.200] >>> Tarea_Altitud
+[ 33.244] -
+[ 33.250] >>> Tarea_Collision
+[ 33.266] --- Tarea_Collision-- Tarea_Altitud
+[ 33.300] >>> Tarea_Velocidad
+[ 33.342] --- Tarea_Velocidad:  600
+[
+[ 33.400] >>> Tarea_Altitud
+[ 33.501] >>> Tarea_Collision
+[ 33.517] --- Tarea_CollisionSSG: Modo manual
+[ 33.544] --- Tarea_Display
+[ 33.600] >>> Tarea_Altitud
+[ 33.644] --- Tarea_Altitud
+[ 33.658] >>> Tarea_Velocidad
+[ 33.700] --- Tarea_Velocidad
+[ 33.750] >>> Tarea_Collision
+[ 33.766] --- Tarea_Collision
+[ 33.800] >>> Tarea_Altitud
+[ 33.844] --- Tarea_Altitud
+[ 33.900] >>> Tarea_Velocidad
+[ 33.942] --- Tarea_Velocidad
+[ 34.000] >>> Tarea_Collision
+[ 34.016] --- Tarea_Collision
+[ 34.031] >>> Tarea_Altitud
+[ 34.076] --- Tarea_Altitud
+[ 34.090] >>> Tarea_Display
+[ 34.196
+[ 34.200] >>> Tarea_Altitud
+[ 34.244] -
+[ 34.250] >>> Tarea_Collision
+[ 34.267] --- Tarea_Collision-- Tarea_Altitud
+[ 34.290] >>> Tarea_Velocidad
+[ 34
+[ 34.400] >>> Tarea_Altitud
+[ 34.444] --- Tarea_Altitud.398] --- Tarea_Display
+[ 34.500] >>> Tarea_Collision
+[ 34.516] --- Tarea_Collision
+[ 34.531] >>> Tarea_Velocidad
+[ 34.573] --- Tarea_Velocidad
+[ 34.600] >>> Tarea_Altitud
+[ 34.644] --- Tarea_Altitud
+[ 34.750] >>> Tarea_Collision
+[ 34.766] --- Tarea_Collision
+[ 34.800] >>> Tarea_Altitud
+[ 34.844] --- Tarea_Altitud
+[ 34.858] >>> Tarea_Velocidad
+[ 34.900] --- Tarea_Velocidad
+[ 35.000] >>> Tarea_Collision
+[ 35.016] --- Tarea_Collision
+[ 35.031] >>> Tarea_Altitud
+[ 35.076] --- Tarea_Altitud
+[ 35.090] >>> Tarea
+[ 35.100] >>> Tarea_Velocidad
+[ 35.142] --- Tarea_Velocida_Display
+[ 35.200] >>> Tarea_Altitud
+[ 35.244] -
+[ 35.250] >>> Tarea_Collision
+[ 35.266] --- Tarea_Collisio-- Tarea_Altitud
+[ 35.39
+[ 35.401] >>> Tarea_Altitud
+[ 35.445] --- Tarea_Altitud
+[ 35.459] >>> Tarea_Velocidad
+[ 35.501] >>> Tarea_Collision
+[ 35.517] --- Tarea_Collision
+[ 35.532] --- Tarea_Velocidad7] --- Tarea_Display
+[ 35.600] >>> Tarea_Altitud
+[ 35.644] --- Tarea_Altitud
+[ 35.700] >>> Tarea_Velocidad
+[ 35.742] --- Ta
+[ 35.750] >>> Tarea_Collision
+[ 35.767] --- Tarea_Collisionrea_Velocidad
+[ 35.800] >>> Tarea_Altitud
+[ 35.844] --- Tarea_Altitud
+[ 36.000] >>> Tarea_Collision
+[ 36.016] --- Tarea_Collision
+[ 36.031] >>> Tarea_Altitud
+[ 36.075] --- Tarea_Altitud
+[ 36.090] >>> Tarea_Velocidad
+[ 36.132] --- Tarea_Velocidad
+[ 36.147] >>> Tarea_Display
+[ 36.200] >>> Tarea_Altitud
+[ 36.244] -
+[ 36.250] >>> Tarea_Collision
+[ 36.266] --- Tarea_Collision-- Tarea_Altitud
+[ 36.300] >>> Tarea_Velocidad
+[ 36.342] --- Tarea_Velocidad:  600
+[
+[ 36.400] >>> Tarea_Altitud
+[ 36.505] >>> Tarea_Collision
+[ 36.517] --- Tarea_CollisionSSG: Modo manual
+[ 36.544] --- Tarea_Display
+[ 36.600] >>> Tarea_Altitud
+[ 36.644] --- Tarea_Altitud
+[ 36.658] >>> Tarea_Velocidad
+[ 36.700] --- Tarea_Velocidad
+[ 36.750] >>> Tarea_Collision
+[ 36.766] --- Tarea_Collision
+[ 36.800] >>> Tarea_Altitud
+[ 36.844] --- Tarea_Altitud
+[ 36.900] >>> Tarea_Velocidad
+[ 36.942] --- Tarea_Velocidad
+[ 37.000] >>> Tarea_Collision
+[ 37.016] --- Tarea_Collision
+[ 37.031] >>> Tarea_Altitud
+[ 37.076] --- Tarea_Altitud
+[ 37.090] >>> Tarea_Display
+[ 37.196
+[ 37.200] >>> Tarea_Altitud
+[ 37.244] -
+[ 37.250] >>> Tarea_Collision
+[ 37.267] --- Tarea_Collision-- Tarea_Altitud
+[ 37.290] >>> Tarea_Velocidad
+[ 37
+[ 37.400] >>> Tarea_Altitud
+[ 37.444] --- Tarea_Altitud.398] --- Tarea_Display
+[ 37.500] >>> Tarea_Collision
+[ 37.516] --- Tarea_Collision
+[ 37.531] >>> Tarea_Velocidad
+[ 37.573] --- Tarea_Velocidad
+[ 37.600] >>> Tarea_Altitud
+[ 37.644] --- Tarea_Altitud
+[ 37.750] >>> Tarea_Collision
+[ 37.766] --- Tarea_Collision
+[ 37.800] >>> Tarea_Altitud
+[ 37.844] --- Tarea_Altitud
+[ 37.858] >>> Tarea_Velocidad
+[ 37.900] --- Tarea_Velocidad
+[ 38.000] >>> Tarea_Collision
+[ 38.016] --- Tarea_Collision
+[ 38.031] >>> Tarea_Altitud
+[ 38.076] --- Tarea_Altitud
+[ 38.090] >>> Tarea
+[ 38.100] >>> Tarea_Velocidad
+[ 38.142] --- Tarea_Velocida_Display
+[ 38.200] >>> Tarea_Altitud
+[ 38.244] --
+[ 38.251] >>> Tarea_Collision
+[ 38.267] --- Tarea_Collision- Tarea_Altitud
+[ 38.3
+[ 38.401] >>> Tarea_Altitud
+[ 38.445] --- Tarea_Altitud
+[ 38.459] >>> Tarea_Velocidad
+[ 38.501] >>> Tarea_Collision
+[ 38.517] --- Tarea_Collision
+[ 38.532] --- Tarea_Velocidad97] --- Tarea_Display
+[ 38.600] >>> Tarea_Altitud
+[ 38.644] --- Tarea_Altitud
+[ 38.700] >>> Tarea_Velocidad
+[ 38.742] --- Ta
+[ 38.750] >>> Tarea_Collision
+[ 38.767] --- Tarea_Collisionrea_Velocidad
+[ 38.800] >>> Tarea_Altitud
+[ 38.844] --- Tarea_Altitud
+[ 39.000] >>> Tarea_Collision
+[ 39.016] --- Tarea_Collision
+[ 39.031] >>> Tarea_Altitud
+[ 39.075] --- Tarea_Altitud
+[ 39.090] >>> Tarea_Velocidad
+[ 39.132] --- Tarea_Velocidad
+[ 39.147] >>> Tarea_Display
+[ 39.200] >>> Tarea_Altitud
+[ 39.244] -
+[ 39.250] >>> Tarea_Collision
+[ 39.266] --- Tarea_Collision-- Tarea_Altitud
+[ 39.300] >>> Tarea_Velocidad
+[ 39.342] --- Tarea_Velocidad:  600
+[
+[ 39.400] >>> Tarea_Altitud
+[ 39.501] >>> Tarea_Collision
+[ 39.517] --- Tarea_CollisionSSG: Modo manual
+[ 39.544] --- Tarea_Display
+[ 39.600] >>> Tarea_Altitud
+[ 39.644] --- Tarea_Altitud
+[ 39.658] >>> Tarea_Velocidad
+[ 39.700] --- Tarea_Velocidad
+[ 39.750] >>> Tarea_Collision
+[ 39.766] --- Tarea_Collision
+[ 39.800] >>> Tarea_Altitud
+[ 39.844] --- Tarea_Altitud
+[ 39.900] >>> Tarea_Velocidad
+[ 39.942] --- Tarea_Velocidad
+[ 40.000] >>> Tarea_Collision
+[ 40.016] --- Tarea_Collision
+[ 40.032] >>> Tarea_Altitud
+[ 40.076] --- Tarea_Altitud
+[ 40.090] >>> Tarea_Modo
+[ 40.103] --- Tarea_Modo

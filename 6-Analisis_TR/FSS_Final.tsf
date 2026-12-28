@@ -1,0 +1,21 @@
+task set FSS_Final with 5 tasks and 3 locks is
+  lock Current_Speed_Altitude;
+  lock Pitch_Roll_Command;
+  lock Estado_y_Modo;
+
+  task Tarea_Collision is periodic (12, 250, 0, 0, 45, 0, 0, 80, 0)
+     uses Current_Speed_Altitude (7), Pitch_Roll_Command (18), Estado_y_Modo (1);
+
+  task Tarea_Altitud_Joystick is periodic (11, 200, 0, 0, 57, 0, 0, 200, 0)
+     uses Current_Speed_Altitude (18), Pitch_Roll_Command (38), Estado_y_Modo (2);
+
+  task Tarea_Velocidad is periodic (10, 300, 0, 0, 48, 0, 0, 300, 0)
+     uses Current_Speed_Altitude (7), Pitch_Roll_Command (38), Estado_y_Modo (1);
+
+  task Tarea_Modo is sporadic (9, 330, 0, 0, 13, 0, 0, 330, 0)
+     uses Estado_y_Modo (1);
+
+  task Tarea_Display is periodic (8, 1000, 0, 0, 150, 0, 0, 1000, 0)
+     uses Estado_y_Modo (2);
+
+end FSS_Final;
